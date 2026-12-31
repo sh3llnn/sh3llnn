@@ -1,18 +1,15 @@
-# Hello, I'm Shallin!
+# sh3llnn 👾
 
-<!--
-**sh3llnn/sh3llnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `whoami`
+A curious mind exploring the world of code
 
-Here are some ideas to get you started:
+### 🧩 Currently Exploring
+- Cybersecurity
+- Machine Learning
+- Data Science
+  
+### ⚡Tech Stack
+Python | Java | C | Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## Education
-- **B.Tech** - Rajadhani Institute of Engineering and Tachnology, Trivandrum
+### 🌌 Beyond Code
+Learning, experimenting and building.
